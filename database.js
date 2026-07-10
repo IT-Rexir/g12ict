@@ -7,14 +7,14 @@
  */
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAtZcgtvvAhTYDVqZ4HgfNHmPoIV78Z17k",
-  authDomain: "messagerdiy.firebaseapp.com",
-  databaseURL: "https://messagerdiy-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId: "messagerdiy",
-  storageBucket: "messagerdiy.firebasestorage.app",
-  messagingSenderId: "700057467076",
-  appId: "1:700057467076:web:8739c63d06962ccfe03191",
-  measurementId: "G-0H9H8028LT"
+  apiKey: "AIzaSyCmhmx-xWEvKDIjtt43IsqZduRP-EyTjIU",
+  authDomain: "attendance-f61dc.firebaseapp.com",
+  databaseURL: "https://attendance-f61dc-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "attendance-f61dc",
+  storageBucket: "attendance-f61dc.firebasestorage.app",
+  messagingSenderId: "441272090418",
+  appId: "1:441272090418:web:862fe4b4a38ba92838212b",
+  measurementId: "G-QEN8WHNQHP"
 };
 
 firebase.initializeApp(firebaseConfig);
